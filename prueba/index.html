@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="index.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+            <header class="ini d-flex justify-content-between align-items-center px-4">
+        <h4 class="logo1 m-0">
+    <a href="#inicio" id="btn-logo">
+        <img src="./Logotipo de Vertex.svg" style="width:100px;" alt="Vertex">
+    </a>
+</h4>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                    <span class="navbar-toggler-icon"></span><!--barra superior-->
+                </button>
+                <div class="collapse navbar-collapse" id="menuNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#inicio" id="btn-inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#sobre-nosotros" id="btn-sobre">Sobre Nosotros</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                                Nuestros Productos
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#punto-venta" id="btn-pnv">Punto de Venta (Software)</a></li>
+                                <li><a class="dropdown-item" href="#">Sistema de ruta</a></li>
+                                <li><a class="dropdown-item" href="#">Certificación facturas</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#contacto" id="btn-cont">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>   
+            <div class="contform">
+                <div class="textocont">
+                <h1>¿Software a medida?</h1>
+                <p>Escribanos para comenzar a cotizar y que nuestro equipo pueda comenzar a generar una propuesta atractiva e innovadora para amplificar su visión.</p>
+                </div>
+    <form action="guardar.php" method="POST"><!--link para el gmali-->
+        <div class="fila">
+            <div class="campo">
+                <label class="namco">Nombre</label>
+                <input class="nomtco" type="text" name="name" required><!--pedimo el nombre y required es para que se haga si o si-->
+            </div>
+            <div class="campo">
+                <label class="telco">Celular (Opcional)</label>
+                <label>Teléfono</label>
+                <input class="teltco" type="tel" name="telefono" maxlength="8"
+                oninput="this.value=this.value.replace(/[^0-9]/g,'')"><!--pedimos 8 numeros de telefonos-->
+            </div>
+        </div>
+        <div class="fila1">
+        <div class="campi">
+            <label class="corco">Correo electrónico</label>
+            <input class="cortco" type="email" name="email" required><!--pedimos obligatoriamente un gmal y que sea valido-->
+        </div>
+        </div>
+       <button id="btnEnviar" class="btnco" type="submit">Enviar</button>
+       <input type="hidden" name="_next" value="http://127.0.0.1:5500/index.html"><!--recargamos otra vez la pagina-->
+   <input type="hidden" name="_captcha" value="false"><!--para que no salga el captcha-->
+    </form>
+</div>
+    <div class="top-bar"><!--barra de abajo con links-->
+    <div class="social-icons">
+        <h2> SIGUENOS EN NUESTRAS REDES </h2>
+        <a href="https://www.facebook.com/share/16XUyC2C4v/" target="_blank">
+            <img src="facebook_icon-icons.com_65207.ico" alt="face">
+        </a>
+        <a href="https://www.instagram.com/somosvertexlatam?igsh=MTEwMGx1bm9pZnVibg==" target="_blank">
+            <img src="instagram_icon-icons.com_75093.ico" alt="insta">
+        </a>
+        <a href="https://www.tiktok.com/@somosvertexlatam?_r=1&_t=ZS-94O7drs9VaR" target="_blank">
+            <img src="tik_tok_black_logo_icon_147071.ico" alt="tik">
+        </a>
+    </div>
+</div>
+<script>
+
+const formulario = document.querySelector("form");
+const boton = document.getElementById("btnEnviar");
+
+formulario.addEventListener("submit", function(){
+
+    boton.textContent = "Mensaje enviado";
+    boton.classList.add("enviado");
+    boton.disabled = true;
+
+});
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

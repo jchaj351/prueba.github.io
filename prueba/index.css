@@ -1,0 +1,196 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+overflow-x:hidden;
+font-family: Arial, sans-serif;
+}
+
+/* IMAGENES RESPONSIVAS */
+img{
+max-width:100%;
+height:auto;
+display:block;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container{
+width:100%;
+max-width:1200px;
+margin:auto;
+padding:0 20px;
+}
+.ini{
+width:100%;
+padding:10px 20px;
+background:#4A4646;
+}
+.contform{
+width:80%;
+max-width:1000px;
+margin:50px auto;
+text-align:center;
+}
+
+.fila{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-bottom:20px;
+}
+
+.campo{
+width:100%;
+max-width:300px;
+text-align:left;
+}
+
+.campo input{
+width:100%;
+padding:10px;
+font-size:16px;
+border:2px solid #000;
+border-radius:4px;
+}
+
+.campi{
+max-width:640px;
+margin:auto;
+}
+
+.campi input{
+width:100%;
+padding:10px;
+border:2px solid #000;
+}
+
+.btnco{
+margin-top:20px;
+background:#4A4646;
+color:white;
+border:none;
+padding:12px 35px;
+font-size:18px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.btnco:hover{
+opacity:.8;
+}
+
+/*estilo de letas de correo electronico*/
+.textocont{
+    text-align: center;
+    padding: 60px 80px;
+}
+.textocont h2{
+    font-size: 45px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 20px;
+}
+.textocont p{
+    font-size: 24px;
+    font-weight: 400;
+    color: #333;
+    max-width: 900px;
+    margin: 0 auto; /* centra el párrafo */
+    line-height: 1.5;
+}
+.contform {
+    width: 80%;
+    max-width: 1100px;
+    margin: 50px auto;
+    text-align: center;
+}
+.fila {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+.campo {
+    text-align: left;
+    width: 100%;
+    max-width: 300px;
+}
+.campo label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #132D46;
+    max-width: 60%;
+}
+.campo input {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border: 2px solid #000;
+    border-radius: 4px;
+}
+.campi {
+    text-align: left;
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto 30px auto;
+}
+.campi label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #132D46;
+    max-width: 60%;
+}
+.campi input {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border: 2px solid #000;
+    border-radius: 4px;
+}
+.btnco {
+    display: block;
+    margin: 30px auto 0 auto;
+    background: #4A4646;
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    font-size: 22px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.btnco:hover {
+    opacity: 0.8;
+}
+.btnco.enviado{
+background:#bfbfbf;
+color:#333;
+cursor:default;
+}
+/* barra de redes sociales */
+.top-bar{
+background:#4A4646;
+padding:10px 40px;
+color:white;
+}
+
+.social-icons{
+display:flex;
+justify-content:flex-end;
+align-items:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.social-icons img{
+width:35px;
+filter:invert(1);
+transition:transform .3s;
+}
+
+.social-icons img:hover{
+transform:scale(1.6);
+}

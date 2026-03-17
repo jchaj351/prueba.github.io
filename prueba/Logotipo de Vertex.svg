@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1920 1080">
+  <!-- Generator: Adobe Illustrator 29.8.2, SVG Export Plug-In . SVG Version: 2.1.1 Build 3)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #c0b600;
+      }
+
+      .st1 {
+        fill: #b700c1;
+      }
+
+      .st2 {
+        fill: #fff;
+      }
+
+      .st2, .st3, .st4 {
+        isolation: isolate;
+      }
+
+      .st2, .st4 {
+        font-family: Geologica-Bold, Geologica;
+        font-size: 417.94px;
+        font-weight: 700;
+      }
+
+      .st5 {
+        fill: #00c3a4;
+      }
+
+      .st4, .st6 {
+        fill: #132d46;
+      }
+
+      .st7 {
+        fill: #c1b700;
+      }
+
+      .st8 {
+        display: none;
+      }
+
+      .st9 {
+        fill: #00c4a5;
+      }
+
+      .st10 {
+        fill: #b600c0;
+      }
+    </style>
+  </defs>
+  <g id="Capa_11" data-name="Capa_1" class="st8">
+    <g>
+      <g>
+        <g class="st3">
+          <text class="st4" transform="translate(70.71 609.35)"><tspan x="0" y="0">V</tspan></text>
+        </g>
+        <g class="st3">
+          <text class="st4" transform="translate(385.09 609.35)"><tspan x="0" y="0">E</tspan></text>
+        </g>
+        <g class="st3">
+          <text class="st4" transform="translate(685.38 609.35)"><tspan x="0" y="0">R</tspan></text>
+        </g>
+        <g class="st3">
+          <text class="st4" transform="translate(986.97 609.35)"><tspan x="0" y="0">T</tspan></text>
+        </g>
+        <g class="st3">
+          <text class="st4" transform="translate(1268.06 609.78)"><tspan x="0" y="0">E</tspan></text>
+        </g>
+        <g class="st3">
+          <text class="st4" transform="translate(1561.12 609.03)"><tspan x="0" y="0">X</tspan></text>
+        </g>
+      </g>
+      <path class="st9" d="M69.04,866.17v-169.13c0-.82.66-1.48,1.48-1.48h1356.29c1.85,0,2.02,2.71.18,2.94L70.7,867.63c-.88.11-1.66-.58-1.66-1.47h0Z"/>
+      <path class="st1" d="M1845.11,698.12v167.49c0,1.23-1,2.23-2.23,2.23H603.19c-2.78,0-3.06-4.07-.3-4.45l1239.68-167.49c1.34-.18,2.53.86,2.53,2.21h0Z"/>
+      <path class="st7" d="M162.11,212.16h1595.79c1.29,0,2.34,1.05,2.34,2.34h0c0,1.29-1.05,2.33-2.34,2.33H162.11c-1.29,0-2.34-1.05-2.34-2.34h0c0-1.29,1.05-2.33,2.34-2.33Z"/>
+    </g>
+  </g>
+  <g>
+    <g>
+      <g class="st3">
+        <path class="st6" d="M176.98,609.34l-107.81-292.52h78.14l69.99,204.34,68.74-204.34h76.89l-106.98,292.52h-78.98Z"/>
+      </g>
+      <g class="st3">
+        <path class="st6" d="M419.65,609.34v-292.52h205.6v60.17h-136.23v54.32h114.29v55.58h-114.29v61.64h137.9v60.8h-207.27Z"/>
+      </g>
+      <g class="st3">
+        <path class="st6" d="M719.9,609.34v-292.52h118.68c21.73,0,40.71,3.52,56.94,10.55,16.23,7.04,28.76,17.24,37.61,30.61,8.84,13.37,13.27,29.39,13.27,48.06,0,14.35-2.72,26.99-8.15,37.92-5.43,10.94-12.89,20.03-22.36,27.27-9.47,7.24-20.2,12.68-32.18,16.3l78.77,121.81h-82.32l-65.19-107.6h-25.7v107.6h-69.37ZM789.26,446.16h40.95c14.49,0,25.8-2.85,33.95-8.57,8.15-5.71,12.22-14.76,12.22-27.16s-3.87-21.76-11.6-27.68c-7.73-5.92-18.77-8.88-33.12-8.88h-42.41v72.29Z"/>
+      </g>
+      <g class="st3">
+        <path class="st6" d="M1072.84,609.34v-229.21h-77.93v-63.31h225.65v63.31h-77.93v229.21h-69.79Z"/>
+      </g>
+      <g class="st3">
+        <path class="st6" d="M1302.5,609.77v-292.52h205.6v60.17h-136.23v54.32h114.29v55.58h-114.29v61.64h137.9v60.8h-207.27Z"/>
+      </g>
+      <g class="st3">
+        <path class="st6" d="M1566.88,609.02l90.47-148.97-86.71-143.54h83.58l52.86,90.89,54.53-90.89h81.49l-88.8,144.79,90.68,147.72h-84.2l-56.62-96.53-55.37,96.53h-81.91Z"/>
+      </g>
+    </g>
+    <path class="st5" d="M1426.74,695.54H70.64c-.82,0-1.48.66-1.48,1.48v169.1c0,.89.78,1.58,1.66,1.47l1356.1-169.1c1.84-.23,1.67-2.94-.18-2.94h0Z"/>
+    <path class="st10" d="M1844.98,698.09v167.46c0,1.23-1,2.23-2.23,2.23H603.24c-2.78,0-3.06-4.07-.3-4.45l1239.51-167.46c1.34-.18,2.53.86,2.53,2.21h0Z"/>
+    <path class="st0" d="M162.22,212.21h1595.56c1.29,0,2.34,1.05,2.34,2.34h0c0,1.29-1.05,2.33-2.34,2.33H162.22c-1.29,0-2.34-1.05-2.34-2.34h0c0-1.29,1.05-2.33,2.34-2.33Z"/>
+  </g>
+  <g id="Capa_2" class="st8">
+    <g>
+      <g>
+        <g class="st3">
+          <text class="st2" transform="translate(70.71 609.35)"><tspan x="0" y="0">V</tspan></text>
+        </g>
+        <g class="st3">
+          <text class="st2" transform="translate(385.09 609.35)"><tspan x="0" y="0">E</tspan></text>
+        </g>
+        <g class="st3">
+          <text class="st2" transform="translate(685.38 609.35)"><tspan x="0" y="0">R</tspan></text>
+        </g>
+        <g class="st3">
+          <text class="st2" transform="translate(986.97 609.35)"><tspan x="0" y="0">T</tspan></text>
+        </g>
+        <g class="st3">
+          <text class="st2" transform="translate(1268.06 609.78)"><tspan x="0" y="0">E</tspan></text>
+        </g>
+        <g class="st3">
+          <text class="st2" transform="translate(1561.12 609.03)"><tspan x="0" y="0">X</tspan></text>
+        </g>
+      </g>
+      <path class="st9" d="M69.04,866.17v-169.13c0-.82.66-1.48,1.48-1.48h1356.29c1.85,0,2.02,2.71.18,2.94L70.7,867.63c-.88.11-1.66-.58-1.66-1.47h0Z"/>
+      <path class="st1" d="M1845.11,698.12v167.49c0,1.23-1,2.23-2.23,2.23H603.19c-2.78,0-3.06-4.07-.3-4.45l1239.68-167.49c1.34-.18,2.53.86,2.53,2.21h0Z"/>
+      <path class="st7" d="M162.11,212.16h1595.79c1.29,0,2.34,1.05,2.34,2.34h0c0,1.29-1.05,2.33-2.34,2.33H162.11c-1.29,0-2.34-1.05-2.34-2.34h0c0-1.29,1.05-2.33,2.34-2.33Z"/>
+    </g>
+  </g>
+</svg>
